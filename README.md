@@ -11,6 +11,8 @@
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/yo5on">LinkedIn</a>
   &nbsp;·&nbsp;
+  <a href="https://leetcode.com/u/yo5on/">LeetCode</a>
+  &nbsp;·&nbsp;
   <a href="mailto:yo5on2025@gmail.com">Email</a>
 </p>
 
